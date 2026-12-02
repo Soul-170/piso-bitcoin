@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-01",
-  "precio_usd": 59571.99,
+  "actualizado": "2026-12-02",
+  "precio_usd": 59571.79,
   "rows": [
     {
       "key": "precio_btc",
@@ -10,7 +10,7 @@
     },
     {
       "key": "dias_ath",
-      "valor": "421 días",
+      "valor": "422 días",
       "objetivo": "≥ 380 días",
       "estado": "ALCANZADO"
     },
@@ -34,7 +34,7 @@
     },
     {
       "key": "mvrv",
-      "valor": 1.13,
+      "valor": 1.14,
       "objetivo": "≤ 1.00",
       "estado": "LEJOS"
     },
@@ -46,7 +46,7 @@
     },
     {
       "key": "realizado",
-      "valor": 53070.73,
+      "valor": 53003.75,
       "objetivo": "≤ 53000",
       "estado": "ACERCÁNDOSE"
     },

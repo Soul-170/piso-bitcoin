@@ -1,10 +1,10 @@
 {
   "actualizado": "2026-12-08",
-  "precio_usd": 46944.14,
+  "precio_usd": 47424.27,
   "rows": [
     {
       "key": "precio_btc",
-      "valor": "$46,944",
+      "valor": "$47,424",
       "objetivo": "referencia",
       "estado": "INFO"
     },
@@ -16,7 +16,7 @@
     },
     {
       "key": "caida_ath",
-      "valor": "-62.8%",
+      "valor": "-62.4%",
       "objetivo": "≤ -55%",
       "estado": "ALCANZADO"
     },

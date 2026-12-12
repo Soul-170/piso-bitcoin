@@ -1,52 +1,52 @@
 {
-  "actualizado": "2026-12-11",
-  "precio_usd": 46673.7,
+  "actualizado": "2026-12-12",
+  "precio_usd": 47515.68,
   "rows": [
     {
       "key": "precio_btc",
-      "valor": "$46,674",
+      "valor": "$47,516",
       "objetivo": "referencia",
       "estado": "INFO"
     },
     {
       "key": "dias_ath",
-      "valor": "431 días",
+      "valor": "432 días",
       "objetivo": "≥ 380 días",
       "estado": "ALCANZADO"
     },
     {
       "key": "caida_ath",
-      "valor": "-63.0%",
+      "valor": "-62.4%",
       "objetivo": "≤ -55%",
       "estado": "ALCANZADO"
     },
     {
       "key": "ma200w",
-      "valor": 0.57,
+      "valor": 0.58,
       "objetivo": "≤ 1.00",
       "estado": "ALCANZADO"
     },
     {
       "key": "fng",
-      "valor": 5,
+      "valor": 7,
       "objetivo": "≤ 25",
       "estado": "ALCANZADO"
     },
     {
       "key": "mvrv",
-      "valor": 0.87,
+      "valor": 0.83,
       "objetivo": "≤ 1.00",
       "estado": "ALCANZADO"
     },
     {
       "key": "sopr365",
-      "valor": 0.96,
+      "valor": 0.93,
       "objetivo": "≤ 1.00",
       "estado": "ALCANZADO"
     },
     {
       "key": "realizado",
-      "valor": 52183.37,
+      "valor": 51876.13,
       "objetivo": "≤ 53000",
       "estado": "ALCANZADO"
     },

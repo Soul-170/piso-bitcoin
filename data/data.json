@@ -1,10 +1,10 @@
 {
   "actualizado": "2026-12-16",
-  "precio_usd": 44733.92,
+  "precio_usd": 43705.77,
   "rows": [
     {
       "key": "precio_btc",
-      "valor": "$44,734",
+      "valor": "$43,706",
       "objetivo": "referencia",
       "estado": "INFO"
     },
@@ -16,13 +16,13 @@
     },
     {
       "key": "caida_ath",
-      "valor": "-64.6%",
+      "valor": "-65.4%",
       "objetivo": "≤ -55%",
       "estado": "ALCANZADO"
     },
     {
       "key": "ma200w",
-      "valor": 0.54,
+      "valor": 0.53,
       "objetivo": "≤ 1.00",
       "estado": "ALCANZADO"
     },
